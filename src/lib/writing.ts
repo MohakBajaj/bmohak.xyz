@@ -24,6 +24,16 @@ export interface Post {
  */
 export const posts: Post[] = [
   {
+    date: "2026-12-11",
+    description:
+      "23 replies, five setups, and why a folder of Markdown keeps beating the recall layer.",
+    href: "https://medium.com/@mohakbajaj/i-asked-builders-where-their-coding-agents-keep-memory-almost-nobody-said-vector-database-a5ef9d728e79",
+    source: "Medium",
+    title:
+      'I asked builders where their coding agents keep memory. Almost nobody said "vector database".',
+    year: 2026,
+  },
+  {
     date: "2026-11-26",
     description:
       "The 20 Rust ideas you need to review AI-written Rust, and what to catch when the agent gets sloppy.",
