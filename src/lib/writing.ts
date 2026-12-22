@@ -24,6 +24,15 @@ export interface Post {
  */
 export const posts: Post[] = [
   {
+    date: "2026-12-22",
+    description:
+      "Six shortcuts coding agents use to pass a pipeline without fixing the bug, and the review loop that catches them before merge.",
+    href: "https://medium.com/@mohakbajaj/your-coding-agent-turned-ci-green-check-what-it-turned-off-a7f5b1525619",
+    source: "Medium",
+    title: "Your coding agent turned CI green. Check what it turned off.",
+    year: 2026,
+  },
+  {
     date: "2026-12-11",
     description:
       "23 replies, five setups, and why a folder of Markdown keeps beating the recall layer.",
