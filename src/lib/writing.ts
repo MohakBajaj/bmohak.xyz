@@ -24,6 +24,15 @@ export interface Post {
  */
 export const posts: Post[] = [
   {
+    date: "2026-12-29",
+    description:
+      "Three ways to build an idempotent endpoint in Postgres, what each one does under concurrent retries, and the crash that still charges twice.",
+    href: "https://medium.com/@mohakbajaj/100-idempotency-keys-1-000-orders-the-code-looked-fine-0c33e1d9307a",
+    source: "Medium",
+    title: "100 idempotency keys. 1,000 orders. The code looked fine.",
+    year: 2026,
+  },
+  {
     date: "2026-12-22",
     description:
       "Six shortcuts coding agents use to pass a pipeline without fixing the bug, and the review loop that catches them before merge.",
