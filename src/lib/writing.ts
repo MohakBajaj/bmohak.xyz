@@ -26,6 +26,16 @@ export const posts: Post[] = [
   {
     date: "2026-12-29",
     description:
+      "What Rule 8(3) of the DPDP Rules asks for, and how to build a delete button that respects it.",
+    href: "https://medium.com/@mohakbajaj/your-user-taps-delete-indias-privacy-rules-say-keep-the-data-for-a-year-a60ffe2d2e2c",
+    source: "Medium",
+    title:
+      "Your user taps Delete. India's privacy rules say keep the data for a year.",
+    year: 2026,
+  },
+  {
+    date: "2026-12-29",
+    description:
       "Three ways to build an idempotent endpoint in Postgres, what each one does under concurrent retries, and the crash that still charges twice.",
     href: "https://medium.com/@mohakbajaj/100-idempotency-keys-1-000-orders-the-code-looked-fine-0c33e1d9307a",
     source: "Medium",
