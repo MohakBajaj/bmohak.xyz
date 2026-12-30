@@ -15,6 +15,7 @@ const sitemap = (): MetadataRoute.Sitemap => [
   { changeFrequency: "monthly", priority: 0.8, url: url("/about") },
   { changeFrequency: "monthly", priority: 0.6, url: url("/crafts") },
   { changeFrequency: "monthly", priority: 0.6, url: url("/writing") },
+  { changeFrequency: "weekly", priority: 0.6, url: url("/prompts") },
   ...crafts.map((craft) => ({
     changeFrequency: "yearly" as const,
     priority: 0.5,

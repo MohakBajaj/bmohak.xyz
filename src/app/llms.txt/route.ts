@@ -1,5 +1,6 @@
 import { projects, work } from "@/lib/about";
 import { crafts } from "@/lib/crafts";
+import { PROMPTS_INTRO, PROMPTS_TITLE } from "@/lib/prompts";
 import { site } from "@/lib/site";
 import { posts } from "@/lib/writing";
 
@@ -33,6 +34,7 @@ ${posts.map((p) => `- [${p.title}](${abs(p.href)}): ${p.description}`).join("\n"
 ## Pages
 
 - [About](${abs("/about")})
+- [${PROMPTS_TITLE}](${abs("/prompts")}): ${PROMPTS_INTRO}
 - [Resume](${site.resume})
 
 ## Contact

@@ -12,6 +12,7 @@ import type { OpenSource } from "@/lib/github";
 import { getLifelineMarkerHeading } from "@/lib/lifeline-data";
 import { mohak } from "@/lib/lifelines/mohak";
 import { essaySlug, normalizePath } from "@/lib/markdown-paths";
+import { PROMPTS_INTRO, PROMPTS_TITLE, promptsMarkdown } from "@/lib/prompts";
 import { demoSource, installCommand, registryItem } from "@/lib/registry";
 import { site } from "@/lib/site";
 import { isExternal, postsByYear } from "@/lib/writing";
@@ -410,6 +411,12 @@ export const renderPageMarkdown = async (pathname: string) => {
           title: titled("Crafts"),
         },
         craftsIndex()
+      );
+    }
+    case "/prompts": {
+      return markdownDocument(
+        { description: PROMPTS_INTRO, title: titled(PROMPTS_TITLE) },
+        `# ${PROMPTS_TITLE}\n\n${PROMPTS_INTRO}\n\n${promptsMarkdown()}`
       );
     }
     default: {

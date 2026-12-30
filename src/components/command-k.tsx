@@ -35,6 +35,7 @@ const ITEMS: Item[] = [
     label: craft.title,
   })),
   { hint: "/writing", href: "/writing", id: "writing", label: "Writing" },
+  { hint: "/prompts", href: "/prompts", id: "prompts", label: "Prompts" },
   {
     external: true,
     hint: "tui.bmohak.xyz",

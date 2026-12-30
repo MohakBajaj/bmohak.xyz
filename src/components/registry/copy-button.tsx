@@ -7,34 +7,41 @@ import { cn } from "@/lib/utils";
 export const CopyButton = ({
   className,
   label = "Copy",
+  subject,
   value,
 }: {
   className?: string;
   label?: string;
+  /** What gets copied, for screen readers, when many buttons say "Copy". */
+  subject?: string;
   value: string;
 }) => {
-  const [copied, setCopied] = useState(false);
+  const [status, setStatus] = useState<"Copied" | "Copy failed" | null>(null);
 
   const onCopy = async () => {
     try {
       await navigator.clipboard.writeText(value);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 1200);
+      setStatus("Copied");
     } catch {
-      // Clipboard blocked. Leave the label as-is.
+      setStatus("Copy failed");
     }
+    window.setTimeout(() => setStatus(null), 1200);
   };
 
   return (
-    <button
-      className={cn(
-        "text-muted-foreground hover:text-foreground min-h-8 text-xs transition-[color,scale] active:scale-[0.96]",
-        className
-      )}
-      onClick={onCopy}
-      type="button"
-    >
-      {copied ? "Copied" : label}
-    </button>
+    <>
+      <button
+        className={cn(
+          "text-muted-foreground hover:text-foreground min-h-8 text-xs transition-[color,scale] active:scale-[0.96]",
+          className
+        )}
+        onClick={onCopy}
+        type="button"
+      >
+        {status ?? label}
+        {subject ? <span className="sr-only"> {subject}</span> : null}
+      </button>
+      <output className="sr-only">{status}</output>
+    </>
   );
 };

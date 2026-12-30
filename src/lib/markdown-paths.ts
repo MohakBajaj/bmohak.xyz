@@ -1,7 +1,13 @@
 import { crafts } from "@/lib/crafts";
 import { posts } from "@/lib/writing";
 
-const STATIC_PATHS = new Set(["/", "/about", "/crafts", "/writing"]);
+const STATIC_PATHS = new Set([
+  "/",
+  "/about",
+  "/crafts",
+  "/prompts",
+  "/writing",
+]);
 
 const SLUG = /^[a-z0-9-]+$/u;
 
