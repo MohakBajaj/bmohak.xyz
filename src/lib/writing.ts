@@ -24,6 +24,15 @@ export interface Post {
  */
 export const posts: Post[] = [
   {
+    date: "2027-01-01",
+    description:
+      "How 14 near-empty uploads exposed Ansible Galaxy's production secrets, and how to check your own pipeline for the same bug.",
+    href: "https://medium.com/@mohakbajaj/the-registry-only-wanted-to-read-the-docs-the-docs-ran-code-8bd808a37424",
+    source: "Medium",
+    title: "The registry only wanted to read the docs. The docs ran code.",
+    year: 2027,
+  },
+  {
     date: "2026-12-29",
     description:
       "What Rule 8(3) of the DPDP Rules asks for, and how to build a delete button that respects it.",
